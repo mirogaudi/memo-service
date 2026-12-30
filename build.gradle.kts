@@ -19,7 +19,7 @@ plugins {
     jacoco
     id("org.jetbrains.kotlinx.kover") version "0.9.11"
 
-    id("org.owasp.dependencycheck") version "13.0.0"
+    id("org.owasp.dependencycheck") version "13.1.0"
     id("io.github.ben-manes.versions") version "0.67.0"
 
     id("com.bmuschko.docker-remote-api") version "10.0.0"
